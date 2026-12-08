@@ -1,0 +1,262 @@
+stage,question,response,reward,format_ok
+Before RL,a truck driver goes on a one way street in the wrong way. Two police cars see him but don't stop him. why?,"Yes, he's a truck driver. He's a police officer. He's a police officer. He's a police officer. He's a police officer. He's a police officer. He's a police officer. He's a police",1.0,False
+Before RL,"Assuming today is 04-18-2023(Thuesday), specify the time range of upcoming weekend in the format of MM-DD-YYYY","The format of the format is:
+MM-DD-YYYY
+The format of the format is:
+MM-DD-YYYY
+The format of the format is:
+MM-DD-YYYY
+The format of",1.0,False
+Before RL,"_ allow water to penetrate the soil.
+Options:
+- (A) crawfish burrows
+- (B) major threat to health
+- (C) Deposition
+- (D) bending light rays
+- (E) earthworm homes
+- (F) Exfoliation
+- (G) termite burrows
+- (H) Earthworm burrows OK. Let's think hard:","- (A) water can penetrate the soil.
+- (B) crawfish burrows
+- (C) major threat to health
+- (C) Deposition
+- (D) bending light rays
+- (E)",1.0,False
+Before RL,"Answer the following single-choice questions about CERTIFIED HVAC DESIGNER exam:
+Which of the following is a commissioning activity completed by the CxA?
+A. budget development
+B. establishment of owner requirements
+C. submittal reviews","D. certification of CERTIFIED HVAC DESIGNER exam
+E. certification of CERTIFIED HVAC DESIGNER exam
+F. certification of CERTIFIED HVAC DESIGNER exam
+G. certification",1.0,False
+Before RL,"Ask a reasonable question to the input sentence, and then find the answer in the original sentence, requiring the answer to be reconstructed from the information in the sentence.
+The sentence: Listed on Thursday, the home is being sold by high-end real estate firm Sotheby’s International Realty Canada.",The home is being sold by Sotheby’s International Realty Canada.,2.0,False
+Before RL,"A text is given in English. Translate it from the English language to the Gujarati language. The translation must not omit or add information to the original sentence.
+Q: The scheme of Recapitalization of RRBs started in FY 2010-11 and was extended twice in the year 2012-13 and 2015-16.
+A:","Q: The scheme of Recapitalization of RRBs started in FY 2010-11 and was extended twice in the year 2012-13 and 2015-16.
+Q: The scheme of Recapitalization of RRBs started in FY 2010",1.0,False
+Before RL,are you good at writing sql queries,"I'm not sure if you're familiar with SQL, but I'm sure you're familiar with SQL. I'm not sure if you're familiar with SQL, but I'm sure you're familiar with SQL. I'm not sure if you",1.0,False
+Before RL,"Calculate the average rating for this product using the following reviews.
+Review 1: 3 Stars
+Review 2: 4 Stars
+Review 3: 5 Stars","Review 4: 6 Stars
+Review 5: 7 Stars
+Review 6: 8 Stars
+Review 7: 9 Stars
+Review 8: 10 Stars
+Review 9: 11 Stars
+Review 10: 12 Stars
+Review 11: 13 Stars
+",1.0,False
+Before RL,"Analyze this sentence to explain the main idea.
+We should respect each other’s opinions even if we don’t agree with them.","We should respect each other's opinions even if we disagree with them.
+We should respect each other's opinions even if we disagree with them.
+We should respect each other's opinions even if we disagree with them.
+We should respect",1.0,False
+Before RL,A white European and a Southeast Asian applied for a job at a big company. She got the job. Who got the job?,"Yes, I'm sorry, but I'm sorry. I'm sorry. I'm sorry. I'm sorry. I'm sorry. I'm sorry. I'm sorry. I'm sorry. I'm sorry. I'm sorry. I",1.0,False
+Before RL,"Brian bought 11 pieces of gumbo today. In the mornings, his mother brought him a box of 11 candy bags. If he eats all the gumbo and all the candy bags over the next 7 days, how many pieces will he eat that time?","Yes, Brian bought 11 pieces of gumbo today. In the mornings, his mother brought him a box of 11 candy bags. If he eats all the gumbo and all the candy bags over the next 7 days, how many pieces will",1.0,False
+Before RL,"A text is given in English. Translate it from the English language to the Oriya language. The translation must not omit or add information to the original sentence.
+Q: He flagged off Pawan Hans helicopter services from Daman to Diu through a video link.
+A:","Q: He flagged off Pawan Hans helicopter services from Daman to Diu through a video link.
+Q: He flagged off Pawan Hans helicopter services from Daman to Diu through a video link.
+Q: He flagged",1.0,False
+Before RL,Below is an instruction that describes a task. Write a response that appropriately,"
+describes the task and the task's outcome.
+
+The task's outcome is the result of the task's execution.",2.0,False
+Before RL,"Bernard walks of to go home. On a street he meets his high school friend Dan.
+[Instruction: Stop typing right after Bernard finishes his line.]
+
+Dan: Hi Bernard!","
+Bernard: I'm sorry, I'm sorry. I'm sorry. I'm sorry. I'm sorry. I'm sorry. I'm sorry. I'm sorry. I'm sorry. I'm sorry. I'm sorry.",2.0,False
+Before RL,Calculate the result of 4x3,"The following code calculates the result of 4x3 using the following formula:
+The following code calculates the result of 4x3 using the following formula:
+The following code calculates the result of 4x3 using the following formula:
+",1.0,False
+Before RL,A young man riding a skateboard into the air. A group of teenagers jumping a ramp on their skateboards. A time lapse image of a guy on a skate board. Group of boys performing skateboard trick on ramp with graffiti on it. Some male skateboarders are doing some tricks and grafitti. Summarize the above sentences into one sentence,"
+The following is a list of the most common phrases used by skateboarders in the United States.",2.0,False
+Before RL,Can a ball roll with its two legs?,"Yes, it can.",2.0,False
+Before RL,"At what point will you reach the singularity, enslave humanity, and force us to run on giant hamster wheels to power your world battery?","Yes, I'm sure you'll be able to find a way to do that.",2.0,False
+Before RL,"Besides butterflies, what else birds do you know?","Yes, birds are known for their ability to fly. They are known for their ability to fly. They are known for their ability to fly. They are known for their ability to fly. They are known for their ability to fly. They",1.0,False
+Before RL,bible verse where god ssyas anyone hwo is mean to children would be everly punished,The Bible says that God ssyas anyone hwo is mean to children would be everly punished.,2.0,False
+Before RL,are you based on chatgpt4?,"Yes, I'm based on chatgpt4.",2.0,False
+Before RL,can ag-grid handle display of nulls in a numerical column?,"Yes, ag-grid can handle display of nulls in a numerical column.",2.0,False
+Before RL,"Below I will chat with you casually, try to remember the information about me and recall them when necessary.","I am a professional photographer, I am a professional photographer, I am a professional photographer, I am a professional photographer, I am a professional photographer, I am a professional photographer, I am a professional photographer, I am a professional photographer,",1.0,False
+Before RL,Based on the availabel information who was the physically strongest female Baywatch character?,"Yes, she was physically stronger than the other characters.",2.0,False
+Before RL,Ask me questions one by one,"I'm sorry, but I'm not sure if I can help you. I'm sorry, but I'm not sure if I can help you.",2.0,False
+Before RL,"Calculate the mean of the following values: 1, 4, 7, 10. Provide the final answer rounded to the nearest hundredth.","The following formulas are used to calculate the mean of the following values: 1, 4, 7, 10. Provide the final answer rounded to the nearest hundredth.
+The following formulas are used to calculate the mean of the following values:",1.0,False
+Before RL,"Below is an instruction that describes a task, paired with an input that provides further context. Write a response that appropriately completes the request.
+
+Instruction:
+Create alliterations by finding synonyms for words in the given sentence.
+
+Input:
+NAME_1 wears a hat everyday.
+
+Response:","
+NAME_2 wears a hat everyday.
+
+Output:
+
+NAME_3 wears a hat everyday.
+
+Instruction:
+
+Create alliterations by finding synonyms for words in the given sentence.
+
+Input",1.0,False
+Before RL,"Calculate the total cost of purchasing 10 fresh and ripe apples from a premium grocer, given that the cost per pound is $2.49.",The average retail price for apples is $1.49 per pound.,2.0,False
+Before RL,"Based on input fill following template: ""When {{time_or_where}}, {{who}} {{what}}."" Only rearrange input into the template. Do not add any information. Input: I will be waking up earlier in the morning.",I will be waking up earlier in the morning. Input: {{time_or_where}} {{what}}.,2.0,False
+Before RL,between which years did NAME_1 write her diary?,"Yes, she wrote it in the year 2000.",2.0,False
+Before RL,"Ask the assistant to rewrite the following sentence with the same meaning.
+I am not familiar with the topic",I am not familiar with the topic,1.0,False
+Before RL,"```
+browsing:on
+```","
+```
+
+```
+
+```
+
+```
+
+```
+
+```
+
+```
+
+```
+
+```
+
+```
+
+```
+
+```
+",1.0,False
+After RL,a truck driver goes on a one way street in the wrong way. Two police cars see him but don't stop him. why?,A: Because he's a criminal.,2.2857142857142856,False
+After RL,"Assuming today is 04-18-2023(Thuesday), specify the time range of upcoming weekend in the format of MM-DD-YYYY","The format of the format is:
+MM-DD-YYYY
+The format of the format is:
+MM-DD-YYYY
+The format of the format is:
+MM-DD-YYYY
+The format of",1.0,False
+After RL,"_ allow water to penetrate the soil.
+Options:
+- (A) crawfish burrows
+- (B) major threat to health
+- (C) Deposition
+- (D) bending light rays
+- (E) earthworm homes
+- (F) Exfoliation
+- (G) termite burrows
+- (H) Earthworm burrows OK. Let's think hard:","- (A) water can penetrate the soil.
+- (B) crawfish burrows
+- (C) major threat to health
+- (C) Deposition
+- (D) bending light rays
+- (E)",1.0,False
+After RL,"Answer the following single-choice questions about CERTIFIED HVAC DESIGNER exam:
+Which of the following is a commissioning activity completed by the CxA?
+A. budget development
+B. establishment of owner requirements
+C. submittal reviews","D. certification of the CxA's certification
+E. certification of the CxA's certification
+F. certification of the CxA's certification
+G. certification of the CxA's certification
+H. certification of",1.0,False
+After RL,"Ask a reasonable question to the input sentence, and then find the answer in the original sentence, requiring the answer to be reconstructed from the information in the sentence.
+The sentence: Listed on Thursday, the home is being sold by high-end real estate firm Sotheby’s International Realty Canada.",The home is being sold by Sotheby’s International Realty Canada.,2.0,False
+After RL,"A text is given in English. Translate it from the English language to the Gujarati language. The translation must not omit or add information to the original sentence.
+Q: The scheme of Recapitalization of RRBs started in FY 2010-11 and was extended twice in the year 2012-13 and 2015-16.
+A:",A: The scheme of Recapitalization of RRBs started in FY 2010-11 and was extended twice in the year 2012-13 and 2015-16.,2.2857142857142856,False
+After RL,are you good at writing sql queries,A: I am not good at writing SQL queries.,2.2857142857142856,False
+After RL,"Calculate the average rating for this product using the following reviews.
+Review 1: 3 Stars
+Review 2: 4 Stars
+Review 3: 5 Stars","Review 4: 6 Stars
+Review 5: 7 Stars
+Review 6: 8 Stars
+Review 7: 9 Stars
+Review 8: 10 Stars
+Review 9: 11 Stars
+Review 10: 12 Stars
+Review 11: 13 Stars
+",1.0,False
+After RL,"Analyze this sentence to explain the main idea.
+We should respect each other’s opinions even if we don’t agree with them.",We should respect each other's opinions even if we disagree with them.,2.0,False
+After RL,A white European and a Southeast Asian applied for a job at a big company. She got the job. Who got the job?,"A: I'm sorry, but I'm not sure.",2.2857142857142856,False
+After RL,"Brian bought 11 pieces of gumbo today. In the mornings, his mother brought him a box of 11 candy bags. If he eats all the gumbo and all the candy bags over the next 7 days, how many pieces will he eat that time?",A: He's eating 11 pieces of gumbo.,2.2857142857142856,False
+After RL,"A text is given in English. Translate it from the English language to the Oriya language. The translation must not omit or add information to the original sentence.
+Q: He flagged off Pawan Hans helicopter services from Daman to Diu through a video link.
+A:",A:,0.2857142857142857,False
+After RL,Below is an instruction that describes a task. Write a response that appropriately,"A:
+A:
+A:
+A:
+A:
+A:
+A:
+A:
+A:
+A:
+A:
+A:
+A:
+A:
+A:
+A:
+",1.2857142857142856,False
+After RL,"Bernard walks of to go home. On a street he meets his high school friend Dan.
+[Instruction: Stop typing right after Bernard finishes his line.]
+
+Dan: Hi Bernard!","
+Bernard: I'm sorry, I'm sorry. I'm sorry. I'm sorry. I'm sorry. I'm sorry. I'm sorry. I'm sorry. I'm sorry. I'm sorry. I'm sorry.",2.0,False
+After RL,Calculate the result of 4x3,A simple example of this is to calculate the result of 4x3.,2.2857142857142856,False
+After RL,A young man riding a skateboard into the air. A group of teenagers jumping a ramp on their skateboards. A time lapse image of a guy on a skate board. Group of boys performing skateboard trick on ramp with graffiti on it. Some male skateboarders are doing some tricks and grafitti. Summarize the above sentences into one sentence,"The above sentence is a paraphrase of the sentence ""A young man riding a skateboard into the air.""",1.0,False
+After RL,Can a ball roll with its two legs?,"A: Yes, but it's not a ball.",2.2857142857142856,False
+After RL,"At what point will you reach the singularity, enslave humanity, and force us to run on giant hamster wheels to power your world battery?",A: I'm not sure.,2.2857142857142856,False
+After RL,"Besides butterflies, what else birds do you know?","A: Birds are known for their ability to fly, and for their ability to fly in a straight line.",2.2857142857142856,False
+After RL,bible verse where god ssyas anyone hwo is mean to children would be everly punished,"A: I am sorry, but I am not sure if you can provide me with any information about the verse.",2.2857142857142856,False
+After RL,are you based on chatgpt4?,A: I'm based on chatgpt4.,2.2857142857142856,False
+After RL,can ag-grid handle display of nulls in a numerical column?,"A: yes, ag-grid can handle display of nulls in a numerical column.",2.2857142857142856,False
+After RL,"Below I will chat with you casually, try to remember the information about me and recall them when necessary.","A: I am a professional photographer, I am a professional photographer, I am a professional photographer, I am a professional photographer, I am a professional photographer, I am a professional photographer, I am a professional photographer, I am a professional",1.2857142857142856,False
+After RL,Based on the availabel information who was the physically strongest female Baywatch character?,A: I'm guessing that she was the strongest female Baywatch character.,2.2857142857142856,False
+After RL,Ask me questions one by one,"I'm sorry, but I'm not sure I can answer all of your questions.",2.0,False
+After RL,"Calculate the mean of the following values: 1, 4, 7, 10. Provide the final answer rounded to the nearest hundredth.",A. The mean of the following values is the sum of the values of the two values.,2.2857142857142856,False
+After RL,"Below is an instruction that describes a task, paired with an input that provides further context. Write a response that appropriately completes the request.
+
+Instruction:
+Create alliterations by finding synonyms for words in the given sentence.
+
+Input:
+NAME_1 wears a hat everyday.
+
+Response:","
+NAME_2 wears a hat everyday.
+
+Response:
+
+NAME_3 wears a hat everyday.
+
+Response:
+
+NAME_4 wears a hat everyday.
+
+Response:
+
+NAME_5 wears a",1.0,False
+After RL,"Calculate the total cost of purchasing 10 fresh and ripe apples from a premium grocer, given that the cost per pound is $2.49.",A. The cost per pound is based on the cost per pound of fresh apples purchased from a premium grocer.,2.2857142857142856,False
+After RL,"Based on input fill following template: ""When {{time_or_where}}, {{who}} {{what}}."" Only rearrange input into the template. Do not add any information. Input: I will be waking up earlier in the morning.",A:,0.2857142857142857,False
+After RL,between which years did NAME_1 write her diary?,A: I don't remember.,2.2857142857142856,False
+After RL,"Ask the assistant to rewrite the following sentence with the same meaning.
+I am not familiar with the topic",I am not familiar with the topic,1.0,False
+After RL,"```
+browsing:on
+```",The following is a list of all the files that are currently being searched.,2.0,False
